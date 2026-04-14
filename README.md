@@ -1,7 +1,9 @@
 ## Home-Backup-Project
 These are the various tools that I am using to automate and schedule a regular backup of my home files.
+- Robocopy (software used for backup)
+- Hardware: 1 SSD, 4 portable hard disks
 
-#These is a list of the portable hard disks that I am using, along with their respective use cases:
+#And these are the list of the portable hard disks that I am using, along with their respective use cases:
 
 -SSD Hard disk (the main source hard disk for my current files and folders)
 
@@ -14,7 +16,7 @@ These are the various tools that I am using to automate and schedule a regular b
 
 ### Background
 
-My personal files changes regularly due to constant update so there is now a need to backup those files and folder just in case they become unusable (or corrupted) in Google Drive.
+My personal files changes regularly so there is a need to backup those files regularly, just in case they become unusable (or corrupted) in Google Drive.
 Backups must be made so I can easily restore files. Portable hard drives are also used because I can also place them offsite – for protection against fire and other calamities in our home.
 
 ### Understanding
